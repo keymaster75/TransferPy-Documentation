@@ -11,7 +11,7 @@
 <a class="skip" href="#sadrzaj">Pređi na sadržaj</a>
 <header class="site-header">
   <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" focusable="false"><path d="M10 16H37M30 9L37 16L30 23" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 32H11M18 25L11 32L18 39" stroke="#93e8e0" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>TransferPy<span class="brand-subtitle">Dokumentacija</span></a>
-  <nav aria-label="Glavna navigacija"><a href="#namena">Namena</a><a href="#funkcije">Funkcionalnosti</a><a href="#tok">Tok rada</a><a href="#desktop">Desktop</a><a href="#kontakt">Kontakt</a></nav>
+  <nav aria-label="Glavna navigacija"><a href="#namena">Namena</a><a href="#funkcije">Funkcionalnosti</a><a href="#tok">Tok rada</a><a href="#prenos">Prenos studije</a><a href="#desktop">Desktop</a><a href="#izmene">Verzije</a><a href="#kontakt">Kontakt</a></nav>
 </header>
 <main id="sadrzaj" class="container">
   <section class="hero" aria-labelledby="naslov">
@@ -21,7 +21,7 @@
     <p class="lead">Preglednija priprema studija transfernih cena.</p>
     <p>Radni alat koji povezuje klijenta i studiju sa transakcijama, izvorima, obračunima i obrazloženjima. Namenjen je stručnjacima koji pripremaju i pregledaju studije i saradnicima koji unose podatke.</p>
     <div class="actions"><a class="button primary" href="#tok">Kako se radi</a><a class="button secondary" href="mailto:aleksica@gmail.com?subject=TransferPy%20%E2%80%94%20demo">Zatraži demo</a></div>
-    <div class="badges"><span>Desktop izdanje 0.1.1</span><span>CUP / TNMM</span><span>Windows · lokalni rad</span><span>Word / PDF / Excel</span></div>
+    <div class="badges"><span>Dokumentacija za 0.1.3</span><span>CUP / TNMM</span><span>Windows · lokalni rad</span><span>Word / PDF / Excel</span></div>
     </div>
     <img class="hero-wizard" src="images/transferpy-wizard.webp" width="1536" height="1024" alt="ARPy čarobnjak predstavlja TransferPy znak sa dve suprotne strelice" decoding="async" fetchpriority="high">
   </section>
@@ -38,10 +38,10 @@
     <div class="cards">
       <article class="card"><h3>Klijenti, studije i transakcije</h3><p>Povezana lica i grupe transakcija pripadaju aktivnoj studiji. Opis, smer, iznos i izvor prate predmet analize.</p></article>
       <article class="card"><h3>CUP obračuni</h3><p>Jednostavno poređenje ili višestavčni CUP sa cenama, količinama, jedinicama i izvorima. Rezultat i stručni zaključak vode se odvojeno.</p></article>
-      <article class="card"><h3>TNMM i uporediva društva</h3><p>Testirana strana, poslovna marža, izbor društava i jednogodišnji ili višegodišnji podaci. Finansije po godinama, izvori i razlozi uključivanja podržavaju proveru uzorka.</p></article>
-      <article class="card"><h3>Finansijski pregled</h3><p>Pokazatelji i grafikoni poslovanja, izbor opsega godina i poređenje sa izabranim društvima. Izbor za finansijsko poređenje odvojen je od uključivanja u TNMM.</p></article>
+      <article class="card"><h3>TNMM i uporediva društva</h3><p>Testirana strana, poslovna marža, izbor društava i jednogodišnji ili višegodišnji podaci. Finansije po godinama, izmena godišnjih izvora i razlozi uključivanja podržavaju proveru uzorka. Ponderisana marža perioda računa se kao zbir poslovnih rezultata podeljen zbirom prihoda, a ne kao prosek godišnjih procenata.</p></article>
+      <article class="card"><h3>Finansijski pregled</h3><p>Pokazatelji i grafikoni poslovanja, izbor opsega godina i poređenje sa izabranim društvima. Neto dobitak i broj zaposlenih unose se opciono; nedostajući podatak nije nula. Izbor za finansijsko poređenje odvojen je od uključivanja u TNMM.</p></article>
       <article class="card"><h3>Pozajmice i kamate</h3><p>Periodi salda, dani, godišnja osnovica i stope sa izvorima. Pregled obračunate i proknjižene kamate i zaseban Excel radni papir.</p></article>
-      <article class="card"><h3>Unos iz Excela i radni papiri</h3><p>Podržane forme omogućavaju masovni unos iz kopiranih Excel redova, sa validacijom. Excel izvozi obuhvataju finansije, poređenja, TNMM, pozajmice i korekcije.</p></article>
+      <article class="card"><h3>Unos iz Excela i radni papiri</h3><p>Finansije klijenta i uporedivih društava mogu se uneti za više godina iz kopiranih Excel redova, uz izbor jedinice i pregled pre čuvanja. Postojeći podaci klijenta se preskaču; izmena postojeće godine uporedivog društva traži izričitu dozvolu. Prenos u pregled još ne čuva podatke. Excel izvozi obuhvataju finansije, poređenja, TNMM, pozajmice i korekcije.</p></article>
       <article class="card"><h3>Radni Word/PDF i prilozi</h3><p>Izvoz objedinjuje sačuvani narativ, tabele, grafikone, izvore i spisak priloga. Radni ZIP paket sadrži dokumente i označene originale priloga.</p></article>
       <article class="card"><h3>Zaključavanje i arhive studije</h3><p>Ovlašćeni stručnjak zaključava studiju uz razlog i izbor finansijskog opsega. Čuvaju se nepromenljivi snimak podataka i priloga i tadašnji radni Word/PDF. Ponovno otvaranje zahteva razlog; prethodne arhive ostaju sačuvane.</p></article>
       <article class="card"><h3>Pregled i odobravanje</h3><p>Korisničke uloge, istorija izmena i posebni statusi metode, obračuna, zaključka i korekcije pomažu da se jasno vidi šta je još nacrt.</p></article>
@@ -52,7 +52,7 @@
   <section id="tok" aria-labelledby="tok-naslov">
     <p class="eyebrow">Kratko uputstvo</p><h2 id="tok-naslov">Od dokumentovanih podataka do radnog izvoza</h2>
     <ol class="steps">
-      <li><h3>Izaberite klijenta i studiju</h3><p>Proverite godinu i aktivni kontekst pre svakog unosa. Dodajte povezana lica i grupe transakcija sa opisima i izvorima.</p></li>
+      <li><h3>Izaberite klijenta i studiju</h3><p>Proverite godinu i aktivni kontekst pre svakog unosa. Pretraga klijenata radi po nazivu, matičnom broju i PIB-u. Pri dodavanju povezanog lica možete preuzeti osnovne podatke postojećeg klijenta; godišnju povezanost potvrđujete zasebno. Dodajte grupe transakcija sa opisima i izvorima.</p></li>
       <li><h3>Dokumentujte izbor metode</h3><p>U transakcijama otvorite metode i detalje, unesite obrazloženje i pripremite izbor za stručni pregled. Opciona preporuka nije obavezan korak.</p></li>
       <li><h3>Sačuvajte ulaze i pokrenite obračun</h3><p>Za višestavčni CUP koristite donju formu <strong>Nova stavka</strong>; gornja polja pripadaju jednostavnom CUP-u. TNMM koristi izabrane finansije i konfigurisan period. Pozajmice se obrađuju u zasebnoj kartici.</p></li>
       <li><h3>Proverite rezultat i stručne statuse</h3><p>Pregledajte jedinice, valute, periode i izvore. Stručni zaključak, odobrenje obračuna i poreska korekcija imaju zasebne potvrde.</p></li>
@@ -63,16 +63,54 @@
     <p class="note">Detaljniji koraci dostupni su u karticama <strong>Pomoć</strong> i <strong>Rečnik</strong> u aplikaciji. Dugmad Raširi / Skupi menjaju prikaz bez brisanja podataka.</p>
   </section>
 
+  <section id="prenos" aria-labelledby="prenos-naslov">
+    <p class="eyebrow">Izaberite odgovarajući paket</p><h2 id="prenos-naslov">Prenos studije, radni dokument ili backup?</h2>
+    <p>Tri ZIP paketa imaju različitu namenu. Za nastavak rada na studiji na drugom računaru potreban je <strong>strukturisani snimak studije</strong>.</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Vrste paketa i njihova namena">
+      <table><caption>Koji paket treba da preuzmete</caption><thead><tr><th scope="col">Paket</th><th scope="col">Namena i postupak</th><th scope="col">Šta se prenosi</th></tr></thead><tbody>
+        <tr><th scope="row">Radni Word/PDF ZIP</th><td>Pregled, deljenje i ručno uređivanje dokumenta. Preuzima se u kartici Pregled.</td><td>Word, PDF, manifest i izabrani originalni prilozi. <strong>Nije za uvoz studije.</strong></td></tr>
+        <tr><th scope="row">Strukturisani snimak studije</th><td>ADMIN: Pregled → Preuzmi strukturisani snimak. Na odredištu prvo proverite paket, pa potvrdite novu DEMO kopiju.</td><td>Podaci jedne studije i njeni prilozi. Izvorne potvrde čuvaju se kao poreklo; lokalna kopija je nacrt za novi pregled.</td></tr>
+        <tr><th scope="row">SQLite rezervna kopija</th><td>ADMIN: u desktop pokretaču Napravi rezervnu kopiju / Proveri kopiju. Oporavak koristi zaseban postupak.</td><td>Cela lokalna baza, sa korisnicima, istorijom i prilozima. Privatna kopija instalacije; nije paket jedne studije.</td></tr>
+      </tbody></table>
+    </div>
+    <h3>Prenos na drugi računar u četiri koraka</h3>
+    <ol class="steps">
+      <li><p>Na izvornom računaru izaberite klijenta, studiju i godinu. Kao ADMIN preuzmite <strong>strukturisani snimak</strong> i prenesite ZIP na odredišni računar.</p></li>
+      <li><p>Na odredištu koristite izdvojenu DEMO instalaciju sa omogućenim uvozom. U kartici <strong>Pregled</strong> izaberite paket i kliknite <strong>Proveri paket</strong>. Pregled još ne upisuje podatke.</p></li>
+      <li><p>Pregledajte sadržaj i postojeće podatke. Potvrdite kreiranje nove DEMO kopije, pa pokrenite uvoz. Postojeća studija se ne prepisuje; ovo nije sinhronizacija dve instalacije.</p></li>
+      <li><p>Izaberite uvezenu kopiju i proverite godinu, iznose, izvore, priloge i radni izvoz. Lokalni stručni pregled i odobravanje rade se ponovo.</p></li>
+    </ol>
+    <aside class="callout subtle"><h3>Već izabrana lokalna instalacija?</h3><p>Uvoz nije automatski dostupan u svakom režimu. Ako je isključen, sačuvajte postojeće podatke i proverite podešavanje izdvojene instance. Nemojte brisati bazu ili resetovati instalaciju da biste uključili uvoz.</p></aside>
+  </section>
+
   <section id="desktop" aria-labelledby="desktop-naslov">
     <p class="eyebrow">Demonstracija i lokalna instalacija</p><h2 id="desktop-naslov">Rad na Windows računaru</h2>
     <div class="cards">
       <article class="card"><h3>SQLite bez posebnog servera</h3><p>Desktop kandidat nudi DEMO ili lokalni rad. Oba koriste SQLite, sa podacima van instalacionog foldera. DEMO omogućava uvoz studije u izdvojenu kopiju i dodavanje sopstvenih klijenata.</p></article>
       <article class="card"><h3>Aktivacija licence</h3><p>U pokretaču otvorite <strong>Licenca / ID računara</strong>, kopirajte ID i dostavite ga autoru. Dobijeni JSON učitajte dugmetom <strong>Učitaj licencu</strong>. Podržane su probna, godišnja i trajna licenca.</p></article>
-      <article class="card"><h3>Pristup po isteku</h3><p>Desktop bez važeće licence ostaje dostupan za prijavu, pregled, izvoz i backup. Unos i izmene zahtevaju važeću licencu; korisnička uloga i dalje određuje ovlašćenja.</p></article>
-      <article class="card"><h3>Backup i prenos studije</h3><p>ADMIN u pokretaču može napraviti SQLite rezervnu kopiju i tehnički proveriti vraćanje u privremeni folder. Strukturisani paket jedne studije služi prenosu; radni ZIP sa Word/PDF dokumentima ima drugu namenu.</p></article>
+      <article class="card"><h3>Pregled po isteku licence</h3><p>Desktop bez važeće licence ostaje dostupan za prijavu, pregled, izvoz i backup. Unos i izmene zahtevaju važeću licencu; korisnička uloga i dalje određuje ovlašćenja.</p></article>
+      <article class="card"><h3>Backup i prenos studije</h3><p>ADMIN u pokretaču može napraviti SQLite rezervnu kopiju i tehnički proveriti vraćanje u privremeni folder. Strukturisani paket jedne studije služi prenosu u novu DEMO kopiju. Radni ZIP sa Word/PDF dokumentima ima drugu namenu. Izdvojeni oporavak vraća backup u zasebnu instancu, uz proveru i prethodnu kopiju trenutnog stanja.</p></article>
     </div>
-    <div class="actions"><a class="button primary" href="https://github.com/keymaster75/TransferPy-Documentation/releases/download/v0.1.1/TransferPy-Setup-0.1.1-candidate.exe">Preuzmi TransferPy 0.1.1 za Windows</a><a class="button secondary" href="https://github.com/keymaster75/TransferPy-Documentation/releases/tag/v0.1.1">Detalji izdanja</a></div>
+    <aside class="callout"><h3>Status preuzimanja</h3><p><strong>0.1.3:</strong> lokalni Windows build i probno pokretanje upakovane aplikacije su uspešni; installer još nije objavljen u javnom repozitorijumu. <strong>0.1.1:</strong> prethodno javno izdanje dostupno je ispod i ne sadrži sve ovde opisane dopune.</p></aside>
+    <div class="actions"><a class="button primary" href="https://github.com/keymaster75/TransferPy-Documentation/releases/download/v0.1.1/TransferPy-Setup-0.1.1-candidate.exe">Preuzmi prethodno izdanje 0.1.1</a><a class="button secondary" href="https://github.com/keymaster75/TransferPy-Documentation/releases/tag/v0.1.1">Detalji izdanja 0.1.1</a></div>
     <p class="note">Izdanje 0.1.1 prošlo je kućnu probu nadogradnje. Pre instalacije napravite provereni backup i zatvorite TransferPy. Posle pokretanja osvežite prikaz sa <strong>Ctrl+F5</strong> ako pregledač prikazuje prethodnu verziju. U <strong>O aplikaciji → Proveri ažuriranja</strong> ručno proveravate objavljenu verziju preko <code>latest.json</code>; preuzimanje i instalaciju pokrećete sami. Za unos i izmene potrebna je važeća licenca. Poslovni serverski režim ažurira administrator zasebno.</p>
+  </section>
+
+  <section id="izmene" aria-labelledby="izmene-naslov">
+    <p class="eyebrow">Stanje dokumentacije · 8. decembar 2026.</p><h2 id="izmene-naslov">Novosti u verziji 0.1.3</h2>
+    <div class="cards">
+      <article class="card"><h3>Brži unos i pronalaženje</h3><p>Pretraga klijenata i društava, višegodišnji unos finansija iz Excela i popunjavanje povezanog lica iz postojećeg klijenta. Potvrda godišnje povezanosti dostupna je i za već uneto lice.</p></article>
+      <article class="card"><h3>Jasniji prikaz i izvori</h3><p>Izmena izvora finansija po godini, ponderisana marža sačuvanog perioda, opcioni neto dobitak i zaposleni u poređenju, pregledniji Excel grafikoni i jasnije označen opseg godina.</p></article>
+      <article class="card"><h3>Tehničke ispravke</h3><p>Usklađena oznaka verzije, podrška demo uvozu na novoj SQLite šemi i ispravke Windows provere rezervnih kopija. Uklonjeno treperenje pri korišćenju dugmeta Vrh.</p></article>
+      <article class="card"><h3>Potvrđen build, odvojena objava</h3><p>Lokalni Windows build prošao je 386 testova i probu upakovane aplikacije. Javna distribucija i provera ažuriranja prebacuju se na 0.1.3 tek kada stvarni installer bude dostupan.</p></article>
+    </div>
+    <h3 class="subsection-title">Nadogradnja postojeće desktop instalacije</h3>
+    <ol class="steps">
+      <li><p>U postojećem pokretaču napravite i proverite rezervnu kopiju. Lokalnu konfiguraciju čuvajte privatno, odvojeno od paketa studije.</p></li>
+      <li><p>Zatvorite TransferPy pokretač i pokrenite novi setup pod istim Windows korisnikom, preko postojeće instalacije. Deinstalacija nije potrebna.</p></li>
+      <li><p>Pokrenite aplikaciju i, po potrebi, osvežite stranicu sa <strong>Ctrl+F5</strong>. U <strong>O aplikaciji</strong> proverite verziju, pa proverite postojeće klijente, studije, priloge i izvoz.</p></li>
+    </ol>
+    <p class="note">Podaci se čuvaju van instalacionog foldera. Pre potrebne migracije SQLite baze pokretač pravi proverenu kopiju; ako taj korak ne uspe, nadogradnja baze se zaustavlja. Radni izvoz studije ne zamenjuje rezervnu kopiju cele instalacije.</p>
   </section>
 
   <section id="kontakt" class="contact" aria-labelledby="kontakt-naslov">
@@ -82,7 +120,8 @@
     <p><strong>Aleksandar Aleksić</strong> · <a href="mailto:aleksica@gmail.com">aleksica@gmail.com</a></p>
   </section>
 </main>
-<footer class="container footer"><p>TransferPy · Dokumentacija · Ažurirano 7. oktobra 2026.</p><a href="https://github.com/keymaster75/TransferPy-Documentation">Dokumentacioni repozitorijum</a></footer>
+<footer class="container footer"><p>TransferPy · Dokumentacija · Ažurirano 8. decembra 2026.</p><a href="https://github.com/keymaster75/TransferPy-Documentation">Dokumentacioni repozitorijum</a></footer>
 <a class="back-to-top" href="#vrh" aria-label="Vrati se na vrh stranice"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m6 14 6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Na vrh</a>
 </body>
 </html>
+

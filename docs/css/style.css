@@ -58,3 +58,16 @@ code { font-size:.95em; }
 .hero-copy { min-width:0; }
 .hero-wizard { display:block; width:85%; max-width:340px; height:auto; justify-self:center; }
 @media(max-width:850px) { .hero { grid-template-columns:1fr; } .hero-wizard { width:min(80%,320px); } }
+
+
+/* Tables remain readable on small screens; action links also work on light cards. */
+.secondary { color:var(--ink); background:white; border-color:#8296ad; }
+.hero .secondary { color:white; background:transparent; border-color:#8eaaca; }
+.table-scroll { overflow-x:auto; border:1px solid var(--line); border-radius:14px; background:white; }
+.table-scroll:focus-visible { outline:3px solid #f59e0b; outline-offset:4px; }
+table { width:100%; min-width:620px; border-collapse:collapse; text-align:left; }
+caption { padding:16px 20px; font-weight:650; text-align:left; }
+th,td { padding:16px 20px; vertical-align:top; border-top:1px solid var(--line); }
+thead th { background:#e8f0fc; }
+tbody th { width:24%; }
+.subsection-title { margin-top:28px; }

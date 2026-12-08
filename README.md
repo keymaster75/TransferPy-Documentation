@@ -6,10 +6,9 @@ izvorima, stručnim pregledom i radnim izvozom.
 
 **Dokumentacija ažurirana: 8. decembar 2026.**
 
-- **0.1.3:** lokalni Windows build i proba upakovane aplikacije uspešni; javni
-  installer još nije dodat u Releases. Dokumentacija opisuje ovu verziju.
-- **0.1.1:** prethodno javno izdanje dostupno za preuzimanje. `docs/latest.json`
-  ostaje na njemu dok stvarni novi installer ne bude objavljen i proveren.
+- **0.1.3:** javni Windows installer objavljen je 8. decembra 2026; lokalni build
+  i proba upakovane aplikacije su uspešni. Dugme i `docs/latest.json` koriste ovo izdanje.
+- **0.1.1:** prethodno izdanje ostaje dostupno u istoriji Releases-a.
 - Kućna proba nadogradnje 0.1.3 ostaje zasebna potvrda; uspešan build je ne zamenjuje.
 
 ## Dokumentacija i sadržaj
@@ -46,7 +45,13 @@ potvrde ostaju sačuvane kao poreklo.
 
 ## Objava novog installera i ažuriranja
 
-Objaviti samo stvarni Windows setup iz uspešnog build-a. Za pripremljeni kandidat:
+Aktuelni [Release v0.1.3](https://github.com/keymaster75/TransferPy-Documentation/releases/tag/v0.1.3)
+sadrži [Windows installer](https://github.com/keymaster75/TransferPy-Documentation/releases/download/v0.1.3/TransferPy-Setup-0.1.3-candidate.exe)
+veličine 37,377,766 bajtova. SHA-256 koji GitHub beleži za asset
+odgovara originalu iz potvrđenog lokalnog build loga. Manifest i dugme su usklađeni.
+
+Za naredna izdanja objaviti samo stvarni Windows setup iz uspešnog build-a.
+Podaci aktuelnog izdanja:
 
 - Release oznaka u ovom javnom repozitorijumu: `v0.1.3`.
 - Datoteka: `TransferPy-Setup-0.1.3-candidate.exe`.

@@ -71,3 +71,4 @@ th,td { padding:16px 20px; vertical-align:top; border-top:1px solid var(--line);
 thead th { background:#e8f0fc; }
 tbody th { width:24%; }
 .subsection-title { margin-top:28px; }
+.checksum { overflow-wrap:anywhere; }

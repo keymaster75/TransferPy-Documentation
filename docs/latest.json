@@ -2,9 +2,9 @@
   "format": "transferpy-desktop-update",
   "format_version": 1,
   "platform": "windows-x64",
-  "version": "0.1.1",
-  "published_at": "2026-10-07T16:14:08Z",
-  "download_url": "https://github.com/keymaster75/TransferPy-Documentation/releases/download/v0.1.1/TransferPy-Setup-0.1.1-candidate.exe",
-  "sha256": "3c60aa617a033ceb64f1e449619edf06a4c0ed2ce20d36430c6d37d8e176a1d6",
-  "notes": "Zaključavanje i ponovno otvaranje studija uz razlog; arhivske verzije podataka, priloga i radnih Word/PDF izveštaja; izbor opsega godina i pregled istorije; dopunjene Pomoć, Rečnik i O aplikaciji; ručna provera ažuriranja. Kućna proba potvrđena. Pre instalacije napraviti backup i zatvoriti TransferPy. Posle pokretanja osvežiti prikaz sa Ctrl+F5. Dokumenti ostaju radni materijal za stručni pregled."
+  "version": "0.1.3",
+  "published_at": "2026-12-08T11:25:47Z",
+  "download_url": "https://github.com/keymaster75/TransferPy-Documentation/releases/download/v0.1.3/TransferPy-Setup-0.1.3-candidate.exe",
+  "sha256": "c111c12a8c755abf301904e8bf7748a9ac3df59b6aeb45ac3e785d031fb9dd76",
+  "notes": "Pretraga klijenata; višegodišnji unos finansija iz Excela; godišnji izvori i ponderisane TNMM marže; neto dobitak i zaposleni u poređenju; potvrda godišnje povezanosti; ispravke Windows provere backupa i demo uvoza; ažuriran Vite. Windows build i proba upakovane aplikacije uspešni. Pre nadogradnje napraviti i proveriti backup, zatvoriti TransferPy i instalirati preko postojeće verzije. Po potrebi Ctrl+F5. Dokumenti ostaju radni materijal za stručni pregled."
 }
